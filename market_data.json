@@ -1,85 +1,85 @@
 {
   "_comment": "Auto-refreshed monthly by .github/workflows/refresh-data.yml (script: scripts/refresh_market_data.py). DO NOT edit by hand \u2014 your changes will be overwritten on next workflow run. To change the symbol set, edit the script.",
-  "as_of_iso": "2026-10-01",
-  "as_of_label": "PRIOR CLOSE \u00b7 OCT 1, 2026",
+  "as_of_iso": "2026-10-30",
+  "as_of_label": "PRIOR CLOSE \u00b7 OCT 30, 2026",
   "tickers": {
     "NVDA": {
-      "price": 230.86,
-      "change_pct": 1.09,
+      "price": 204.64,
+      "change_pct": -4.22,
       "shares_outstanding": 24147000000,
-      "market_cap": 5574576434738
+      "market_cap": 4941442065262
     },
     "AAPL": {
-      "price": 330.32,
-      "change_pct": -0.81,
+      "price": 344.63,
+      "change_pct": -1.23,
       "shares_outstanding": 14594180000,
-      "market_cap": 4820749644491
+      "market_cap": 5029592324661
     },
     "MSFT": {
-      "price": 512.8,
-      "change_pct": -0.02,
-      "shares_outstanding": 7425545491,
-      "market_cap": 3807819637141
+      "price": 521.91,
+      "change_pct": -1.55,
+      "shares_outstanding": 7426194552,
+      "market_cap": 3875804999200
     },
     "TSLA": {
-      "price": 354.11,
-      "change_pct": -0.2,
-      "shares_outstanding": 3949547394,
-      "market_cap": 1398574169835
+      "price": 399.81,
+      "change_pct": -0.87,
+      "shares_outstanding": 3952730153,
+      "market_cap": 1580341032821
     },
     "AMZN": {
-      "price": 248.23,
-      "change_pct": -0.37,
-      "shares_outstanding": 10786313572,
-      "market_cap": 2677486571893
+      "price": 240.35,
+      "change_pct": -1.41,
+      "shares_outstanding": 10813138306,
+      "market_cap": 2598937857845
     },
     "META": {
-      "price": 725.93,
-      "change_pct": 0.1,
-      "shares_outstanding": 2205128509,
-      "market_cap": 1600768922388
+      "price": 614.99,
+      "change_pct": -1.53,
+      "shares_outstanding": 2214455318,
+      "market_cap": 1361867854391
     },
     "PLTR": {
-      "price": 190.04,
-      "change_pct": 1.6,
+      "price": 184.11,
+      "change_pct": -6.27,
       "shares_outstanding": 2300713329,
-      "market_cap": 437227545596
+      "market_cap": 423584332406
     },
     "GLD": {
-      "price": 382.76,
-      "change_pct": 0.5,
+      "price": 355.78,
+      "change_pct": -3.47,
       "shares_outstanding": 260300000,
-      "market_cap": 99632430542
+      "market_cap": 92609533682
     },
     "LMT": {
-      "price": 505.5,
-      "change_pct": -0.74,
-      "shares_outstanding": 230790753,
-      "market_cap": 116664725642
+      "price": 636.95,
+      "change_pct": -1.03,
+      "shares_outstanding": 231004640,
+      "market_cap": 147138408268
     },
     "BAESY": {
-      "price": 102.89,
-      "change_pct": -0.71,
-      "shares_outstanding": 731775765,
-      "market_cap": 75292408014
+      "price": 110.2,
+      "change_pct": -0.63,
+      "shares_outstanding": 731264563,
+      "market_cap": 80585352611
     },
     "FCX": {
-      "price": 69.28,
-      "change_pct": -1.03,
+      "price": 62.47,
+      "change_pct": -5.55,
       "shares_outstanding": 1436017523,
-      "market_cap": 99487292240
+      "market_cap": 89708016415
     },
     "CRWD": {
-      "price": 266.09,
-      "change_pct": 0.51,
+      "price": 250.43,
+      "change_pct": -4.1,
       "shares_outstanding": 1023934842,
-      "market_cap": 272458818358
+      "market_cap": 256423994983
     },
     "GOOGL": {
-      "price": 338.24,
-      "change_pct": -1.7,
-      "shares_outstanding": 5867155790,
-      "market_cap": 1984506717113
+      "price": 279.84,
+      "change_pct": -1.4,
+      "shares_outstanding": 5888000000,
+      "market_cap": 1647697898438
     }
   }
 }
